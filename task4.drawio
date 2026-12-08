@@ -61,6 +61,15 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="e10" value="1 — 0..N" edge="1" parent="1" source="car" target="charge" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#235a87;strokeWidth=2;fontColor=#235a87;fontSize=15;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1185" y="94" />
+              <mxPoint x="28" y="94" />
+              <mxPoint x="28" y="1004" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="client" value="КЛИЕНТ&#10;&#10;PK  id_клиента&#10;ФИО&#10;Телефон&#10;Email" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#e9eff5;strokeColor=#526779;">
           <mxGeometry as="geometry" x="60" y="110" width="330" height="156" />
         </mxCell>
@@ -79,8 +88,8 @@
         <mxCell id="employee" value="СОТРУДНИК&#10;&#10;PK  id_сотрудника&#10;ФИО&#10;Роль: менеджер / кассир /&#10;сотрудник выдачи и приёма" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#e9eff5;strokeColor=#526779;">
           <mxGeometry as="geometry" x="1020" y="500" width="330" height="156" />
         </mxCell>
-        <mxCell id="charge" value="ДОПЛАТА&#10;&#10;PK  id_доплаты&#10;FK  id_акта → Акт возврата&#10;Основание: топливо / срок / ущерб&#10;Описание&#10;Сумма" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#e9eff5;strokeColor=#526779;">
-          <mxGeometry as="geometry" x="60" y="900" width="330" height="182" />
+        <mxCell id="charge" value="ДОПЛАТА&#10;&#10;PK  id_доплаты&#10;FK  id_акта → Акт возврата&#10;FK  id_автомобиля&#10;Основание: топливо / срок / ущерб&#10;Описание&#10;Сумма" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#e9eff5;strokeColor=#526779;">
+          <mxGeometry as="geometry" x="60" y="900" width="330" height="208" />
         </mxCell>
         <mxCell id="act" value="АКТ ВЫДАЧИ / ВОЗВРАТА&#10;&#10;PK  id_акта&#10;FK  id_договора&#10;FK  id_сотрудника&#10;Тип: выдача / возврат&#10;Дата и время; пробег&#10;Уровень топлива; состояние&#10;UK  (id_договора, тип)" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#e9eff5;strokeColor=#526779;">
           <mxGeometry as="geometry" x="540" y="900" width="330" height="234" />
@@ -105,6 +114,9 @@
         </mxCell>
         <mxCell id="n5" value="Атрибуты и ограничения — проектные решения на основе BPMN; отдельная сущность «сайт» не требуется." vertex="1" parent="1" style="text;html=0;align=left;fontSize=15;">
           <mxGeometry as="geometry" x="60" y="1314" width="1300" height="26" />
+        </mxCell>
+        <mxCell id="n6" value="Доплата: индекс по id_автомобиля. Этот ключ должен совпадать с автомобилем из заявки по акту возврата." vertex="1" parent="1" style="text;html=0;align=left;fontSize=15;">
+          <mxGeometry as="geometry" x="60" y="1340" width="1300" height="26" />
         </mxCell>
       </root>
     </mxGraphModel>

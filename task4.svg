@@ -33,6 +33,9 @@
 <polyline points="540,1020 390,1020" fill="none" stroke="#526779" stroke-width="2"/>
 <text x="506" y="1008" font-size="17" font-weight="bold" paint-order="stroke" stroke="white" stroke-width="5">1</text>
 <text x="416" y="1008" font-size="17" font-weight="bold" paint-order="stroke" stroke="white" stroke-width="5">0..N</text>
+<polyline points="1185,110 1185,94 28,94 28,1004 60,1004" fill="none" stroke="#235a87" stroke-width="2"/>
+<text x="1196" y="106" fill="#235a87" font-size="17" font-weight="bold" paint-order="stroke" stroke="white" stroke-width="5">1</text>
+<text x="38" y="976" fill="#235a87" font-size="17" font-weight="bold" paint-order="stroke" stroke="white" stroke-width="5" transform="rotate(-90 38 976)">0..N</text>
 <rect x="60" y="110" width="330" height="156" rx="6" fill="white" stroke="#526779" stroke-width="1.6"/>
 <path d="M66,110 H384 Q390,110 390,116 V150 H60 V116 Q60,110 66,110" fill="#e9eff5"/>
 <text x="74" y="136" font-size="17" font-weight="bold">КЛИЕНТ</text>
@@ -84,14 +87,15 @@
 <text x="1034" y="590" font-size="15">ФИО</text>
 <text x="1034" y="616" font-size="15">Роль: менеджер / кассир /</text>
 <text x="1034" y="642" font-size="15">сотрудник выдачи и приёма</text>
-<rect x="60" y="900" width="330" height="182" rx="6" fill="white" stroke="#526779" stroke-width="1.6"/>
+<rect x="60" y="900" width="330" height="208" rx="6" fill="white" stroke="#526779" stroke-width="1.6"/>
 <path d="M66,900 H384 Q390,900 390,906 V940 H60 V906 Q60,900 66,900" fill="#e9eff5"/>
 <text x="74" y="926" font-size="17" font-weight="bold">ДОПЛАТА</text>
 <text x="74" y="964" font-size="15">PK  id_доплаты</text>
 <text x="74" y="990" font-size="15">FK  id_акта → Акт возврата</text>
-<text x="74" y="1016" font-size="15">Основание: топливо / срок / ущерб</text>
-<text x="74" y="1042" font-size="15">Описание</text>
-<text x="74" y="1068" font-size="15">Сумма</text>
+<text x="74" y="1016" font-size="15">FK  id_автомобиля</text>
+<text x="74" y="1042" font-size="15">Основание: топливо / срок / ущерб</text>
+<text x="74" y="1068" font-size="15">Описание</text>
+<text x="74" y="1094" font-size="15">Сумма</text>
 <rect x="540" y="900" width="330" height="234" rx="6" fill="white" stroke="#526779" stroke-width="1.6"/>
 <path d="M546,900 H864 Q870,900 870,906 V940 H540 V906 Q540,900 546,900" fill="#e9eff5"/>
 <text x="554" y="926" font-size="17" font-weight="bold">АКТ ВЫДАЧИ / ВОЗВРАТА</text>
@@ -118,4 +122,5 @@
 <text x="60" y="1282" font-size="15">Клиент и автомобиль договора определяются через заявку. Онлайн-платёж может не иметь кассира.</text>
 <text x="60" y="1308" font-size="15">Периоды подтверждённых бронирований одного автомобиля не должны пересекаться.</text>
 <text x="60" y="1334" font-size="15">Атрибуты и ограничения — проектные решения на основе BPMN; отдельная сущность «сайт» не требуется.</text>
+<text x="60" y="1360" font-size="15">Доплата: индекс по id_автомобиля. Этот ключ должен совпадать с автомобилем из заявки по акту возврата.</text>
 </g></svg>
